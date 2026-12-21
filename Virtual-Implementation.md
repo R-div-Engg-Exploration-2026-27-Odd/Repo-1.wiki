@@ -1,9 +1,8 @@
 Flow Chart
-<img width="1600" height="1200" alt="WhatsApp Image 2026-11-24 at 10 00 13 PM" src="https://github.com/user-attachments/assets/dc385697-a84c-498a-a389-1fbac8fc5ba4" />
+<img width="1086" height="1448" alt="WhatsApp Image 2026-12-21 at 11 52 56 AM" src="https://github.com/user-attachments/assets/28b23690-94ee-4d6f-8149-c0919f87611f" />
 
 Circuit Diagram
-
-<img width="1041" height="635" alt="WhatsApp Image 2026-11-24 at 9 51 34 PM" src="https://github.com/user-attachments/assets/70042bd0-fa13-442d-985c-9fce251f07d0" />
+<img width="1536" height="1024" alt="WhatsApp Image 2026-12-21 at 11 53 38 AM" src="https://github.com/user-attachments/assets/188798fd-ec21-464e-9d88-265838b5dfaf" />
 
 3D Model
 <img width="1516" height="745" alt="Screenshot 2026-11-24 220640" src="https://github.com/user-attachments/assets/a8711ec4-1351-4ffd-bfae-7f049d00d467" />
